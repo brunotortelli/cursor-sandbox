@@ -1,0 +1,17 @@
+.button {
+  font-family: var(--sds-typography-body-font-family, 'Inter', sans-serif);
+  border: none;
+  outline: none;
+}
+
+.button:focus-visible {
+  outline: 2px solid var(--sds-color-border-brand-default, #2c2c2c);
+  outline-offset: 2px;
+}
+
+.button-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
