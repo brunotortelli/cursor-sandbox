@@ -1,0 +1,148 @@
+.button-view {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  font-family: var(--sds-typography-body-font-family, 'Inter', sans-serif);
+}
+
+.button-view-header {
+  margin-bottom: 48px;
+  text-align: center;
+}
+
+.button-view-header h1 {
+  font-size: 32px;
+  font-weight: 600;
+  margin: 0 0 8px 0;
+  color: var(--sds-color-text-default-default, #1e1e1e);
+}
+
+.button-view-header p {
+  font-size: 16px;
+  color: var(--sds-color-text-neutral-default, #303030);
+  margin: 0;
+}
+
+.button-section {
+  margin-bottom: 48px;
+}
+
+.button-section h2 {
+  font-size: 24px;
+  font-weight: 600;
+  margin: 0 0 24px 0;
+  color: var(--sds-color-text-default-default, #1e1e1e);
+}
+
+.button-section h3 {
+  font-size: 18px;
+  font-weight: 500;
+  margin: 0 0 16px 0;
+  color: var(--sds-color-text-default-default, #1e1e1e);
+}
+
+.button-section h4 {
+  font-size: 16px;
+  font-weight: 500;
+  margin: 0 0 12px 0;
+  color: var(--sds-color-text-neutral-default, #303030);
+}
+
+.button-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 32px;
+}
+
+.button-group {
+  background: #fafafa;
+  padding: 24px;
+  border-radius: 12px;
+  border: 1px solid #e3e3e3;
+}
+
+.button-examples {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+
+.button-combinations {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.button-variant-group {
+  background: #fafafa;
+  padding: 24px;
+  border-radius: 12px;
+  border: 1px solid #e3e3e3;
+}
+
+.button-state-group {
+  margin-bottom: 24px;
+}
+
+.button-state-group:last-child {
+  margin-bottom: 0;
+}
+
+/* Code Block Styles */
+.code-block {
+  margin-top: 16px;
+  background: #1e1e1e;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #333;
+}
+
+.code-block-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 12px;
+  background: #252526;
+  border-bottom: 1px solid #333;
+}
+
+.code-language {
+  font-size: 12px;
+  color: #858585;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+.copy-button {
+  background: #0e639c;
+  color: white;
+  border: none;
+  padding: 4px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+  font-family: inherit;
+  transition: background 0.2s;
+}
+
+.copy-button:hover {
+  background: #1177bb;
+}
+
+.code-content {
+  margin: 0;
+  padding: 16px;
+  overflow-x: auto;
+  background: #1e1e1e;
+}
+
+.code-content code {
+  font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+  font-size: 13px;
+  line-height: 1.6;
+  color: #d4d4d4;
+  white-space: pre;
+  display: block;
+}
+
